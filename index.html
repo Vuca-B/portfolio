@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dhivuca Bimasakti · Portfolio</title>
+  <meta name="description" content="Portfolio of Dhivuca Bimasakti — projects, technical skills, research, and experience." />
+  <meta name="theme-color" content="#08080D" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/home.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2308080D'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23A78BFA'/%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%23A78BFA'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <canvas id="aurora"></canvas>
+    <div class="sky-veil"></div>
+    <div class="sky-grain"></div>
+  </div>
+
+  <header class="site-head">
+    <nav class="nav" aria-label="Primary">
+      <a href="#home" aria-current="page">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#tools">Tools</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn btn-sm" href="#contact">Get in touch</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span></button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+    <a href="#tools">Tools</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+        <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-top">
+          <span class="pill"><span class="dot"></span>Portfolio · 2026</span>
+          <span class="eyebrow">TELKOM UNIVERSITY</span>
+        </div>
+
+        <div class="hero-layout">
+          <div class="hero-portrait reveal">
+  <div class="portrait-placeholder">
+    <img src="images/user/vu.jpeg" alt="Portrait of Vu">
+  </div>
+</div>
+
+          <div class="hero-copy">
+            <h1 class="hero-name-inline">
+              <span class="line"><span style="--ld: 80ms">Dhivuca</span></span>
+              <span class="line"><span style="--ld: 200ms"><em>Bimasakti.</em></span></span>
+            </h1>
+
+            <p class="hero-sub">An undergraduate student with experience across academic projects, research, data analysis, and team coordination. I enjoy exploring technology beyond conventional boundaries, understanding complex problems, and developing practical solutions through collaboration and continuous learning.</p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">
+                Explore my work
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="#contact">Get in touch</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-foot">
+          <span>Projects · Research · Development · Collaboration</span>
+          <a class="scroll-cue" href="#projects"><i aria-hidden="true"></i> Explore my work</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="band">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="marquee-item">ERP Fundamentals</span>
+          <span class="marquee-item">System Analysis &amp; Design</span>
+          <span class="marquee-item">Enterprise Architecture</span>
+          <span class="marquee-item">Data Analysis</span>
+          <span class="marquee-item">Business Process Modeling</span>
+          <span class="marquee-item">Application Development</span>
+          <span class="marquee-item">ERP Fundamentals</span>
+          <span class="marquee-item">System Analysis &amp; Design</span>
+          <span class="marquee-item">Enterprise Architecture</span>
+          <span class="marquee-item">Data Analysis</span>
+          <span class="marquee-item">Business Process Modeling</span>
+          <span class="marquee-item">Application Development</span>
+        </div>
+      </div>
+
+            <section class="section" id="projects">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="reveal">
+              <span class="eyebrow">Selected work</span>
+              <h2 style="margin-top: 18px">Projects built around <em>real problems.</em></h2>
+            </div>
+            <p class="lede reveal">A selection of academic and collaborative work exploring software development, system design, data, and practical problem-solving.</p>
+          </div>
+
+          <div class="what-list">
+            <article class="what-row reveal">
+              <span class="what-num">01</span>
+              <h3>MedStock.id</h3>
+              <p><strong>Project Manager &amp; Lead Developer.</strong> A web-based platform designed to help healthcare facilities coordinate emergency medicine requests and surplus redistribution. My responsibilities included core development, sprint coordination, Git management, and designing and testing six key performance indicators.</p>
+              <div class="what-vis project-viewer" data-project-viewer aria-label="MedStock application screenshots">
+  <div class="project-viewer-track">
+    <img src="images/projects/medstock/cover.png" alt="MedStock project cover">
+    <img src="images/projects/medstock/login.png" alt="MedStock login page">
+    <img src="images/projects/medstock/dashboard.png" alt="MedStock dashboard">
+    <img src="images/projects/medstock/fitur1.png" alt="MedStock feature screenshot one">
+    <img src="images/projects/medstock/fitur2.png" alt="MedStock feature screenshot two">
+    <img src="images/projects/medstock/fitur3.png" alt="MedStock feature screenshot three">
+  </div>
+</div>
+            </article>
+
+            <article class="what-row reveal">
+              <span class="what-num">02</span>
+              <h3>Youtheal.id</h3>
+              <p><strong>Co-Founder · Secretary &amp; Treasurer.</strong> An academic social-impact project inspired by the second principle of Pancasila, creating an anonymous student-reporting platform for bullying and mental-health concerns. My contributions included research, documentation, platform operation, and coordinating participant activities during the school's project demonstration.</p>
+              <div class="what-vis youtheal-preview">
+  <div class="youtheal-logo-tile">
+    <img src="images/projects/youtheal/logo.jpeg" alt="Youtheal.id original project logo">
+  </div>
+  <div class="youtheal-preview-caption">
+    <span>SOCIAL IMPACT PROJECT</span>
+    <strong>Youtheal.id</strong>
+    <small>Bullying Awareness · Mental Health</small>
+  </div>
+</div>
+            </article>
+
+            <article class="what-row reveal">
+              <span class="what-num">03</span>
+              <h3>Hotel Booking Analysis &amp; Cancellation Prediction</h3>
+              <p>An academic Data Warehouse &amp; Business Intelligence project focused on analyzing hotel booking performance and predicting reservation cancellations. The project integrated a MySQL data warehouse, ETL processes, and an XGBoost prediction model with a Looker Studio dashboard. My contribution focused on developing the dashboard to visualize key performance indicators, booking trends, revenue realization, and cancellation risks, as well as preparing the project report.</p>
+              <div class="what-vis project-viewer" data-project-viewer aria-label="Hotel booking DWBI dashboard screenshots">
+  <div class="project-viewer-track">
+    <img src="images/projects/dwbi/figur1.png" alt="Hotel booking DWBI dashboard overview">
+    <img src="images/projects/dwbi/figur2.png" alt="Hotel booking DWBI dashboard figure 2">
+    <img src="images/projects/dwbi/figur3.png" alt="Hotel booking DWBI dashboard figure 3">
+    <img src="images/projects/dwbi/figur4.png" alt="Hotel booking DWBI dashboard figure 4">
+    <img src="images/projects/dwbi/figur5.png" alt="Hotel booking DWBI dashboard figure 5">
+  </div>
+</div>
+            </article>
+
+            <article class="what-row reveal">
+  <span class="what-num">04</span>
+  <h3>Enterprise Architecture Design for Daesung Steel</h3>
+  <p><strong>TOGAF ADM · Technology Architecture.</strong> An ongoing Enterprise Architecture project applying the TOGAF ADM framework to Daesung Steel Co., Ltd. The project develops an integrated architectural blueprint across Business, Data, Application, and Technology domains to address fragmented information systems and improve operational integration. My assigned contributions focus on Technology Architecture, including infrastructure environments and locations, platform decomposition, and technology architecture gap analysis.</p>
+  <div class="what-vis project-viewer" data-project-viewer aria-label="Daesung Steel enterprise architecture diagrams">
+    <div class="project-viewer-track">
+      <img src="images/projects/EA/diagram1.png" alt="Daesung Steel solution concept diagram">
+      <img src="images/projects/EA/diagram2.png" alt="Daesung Steel value chain diagram">
+      <img src="images/projects/EA/diagram3.png" alt="Daesung Steel business footprint diagram">
+      <img src="images/projects/EA/diagram4.png" alt="Daesung Steel environments and locations diagram">
+      <img src="images/projects/EA/diagram5.png" alt="Daesung Steel platform decomposition diagram">
+      <img src="images/projects/EA/diagram6.png" alt="Daesung Steel technology architecture gap analysis">
+    </div>
+  </div>
+</article>
+
+<article class="what-row reveal">
+              <span class="what-num">05</span>
+              <h3>Chick-Achix — Student Entrepreneurship Project</h3>
+              <p><strong>Design Division.</strong> A student entrepreneurship project focused on developing and marketing Chick-Achix, a chicken-roll food product. My contributions included developing the brand identity, creating promotional materials, and supporting the product's visual presentation across marketing activities.</p>
+              <div class="what-vis project-viewer" data-project-viewer aria-label="Chick-Achix entrepreneurship project gallery">
+                <div class="project-viewer-track">
+                  <img src="images/projects/chick/chick1.png" alt="Chick-Achix logo and brand identity">
+                  <img src="images/projects/chick/chick2.png" alt="Chick-Achix chicken-roll product">
+                  <img src="images/projects/chick/chick3.png" alt="Chick-Achix food preparation and production">
+                  <img src="images/projects/chick/chick4.png" alt="Chick-Achix promotional poster and menu">
+                  <img src="images/projects/chick/chick5.png" alt="Chick-Achix Market Day and sales">
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    <section class="section" id="experience" style="padding-top: 0">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="reveal">
+            <span class="eyebrow">Beyond the classroom</span>
+            <h2 style="margin-top: 18px">Organizational &amp; <em>leadership experience.</em></h2>
+          </div>
+          <p class="lede reveal">Experiences in event operations, external communication, participant coordination, and collaboration.</p>
+        </div>
+
+        <div class="log experience-grid reveal">
+          <article class="log-entry">
+            <span class="log-date">GIBEI · TELKOM UNIVERSITY</span>
+            <h3>SmartVest 2026</h3>
+            <p><strong>Equity Paper Competition Staff</strong></p>
+            <p>Contributed to the operational and administrative coordination of a national equity paper competition focused on fundamental analysis, equity valuation, and sustainable investment. Responsibilities included preparing official correspondence, managing participant registration and inquiries, checking paper submissions, coordinating judge invitations, and serving as a Liaison Officer (LO) and primary contact person.</p>
+          </article>
+
+          <article class="log-entry">
+            <span class="log-date">8–9 AUGUST 2026 · TENGGARONG</span>
+            <h3>Campus Fair KUKAR 2026</h3>
+            <p><strong>Public Relations Staff (HUMAS) &amp; Liaison Officer</strong></p>
+            <p>Handled external communications and university outreach, distributing invitations and coordinating participation from universities across Indonesia. During the event, served as a Liaison Officer (LO) for participating campuses, assisting with communication and on-site coordination.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+            <section class="section" id="tools" style="padding-top: 0">
+        <div class="wrap">
+          <div class="section-head">
+            <div class="reveal">
+              <span class="eyebrow">Tools &amp; technologies</span>
+              <h2 style="margin-top: 18px">A growing <em>technical toolkit.</em></h2>
+            </div>
+            <p class="lede reveal">Technologies, methods, and collaborative skills explored through coursework and project experience.</p>
+          </div>
+
+          <dl class="specs reveal">
+            <div class="spec"><dt>Programming</dt><dd>Java, PHP<small>Programming fundamentals</small></dd></div>
+            <div class="spec"><dt>Web Development</dt><dd>Laravel<small>Web application development</small></dd></div>
+            <div class="spec"><dt>Databases</dt><dd>MySQL, SQLite<small>Relational database systems</small></dd></div>
+            <div class="spec"><dt>System Modeling</dt><dd>UML, BPMN, ERD<small>Analysis and process design</small></dd></div>
+            <div class="spec"><dt>Data &amp; Visualization</dt><dd>Looker Studio<small>Data analysis and reporting</small></dd></div>
+            <div class="spec"><dt>Enterprise Systems</dt><dd>ERP Fundamentals<small>Enterprise resource planning</small></dd></div>
+            <div class="spec"><dt>Version Control</dt><dd>Git<small>Collaborative development</small></dd></div>
+            <div class="spec"><dt>Project Work</dt><dd>Coordination<small>Teamwork and sprint management</small></dd></div>
+          </dl>
+        </div>
+      </section>
+
+            <section class="section" id="certifications" style="padding-top: 0">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="reveal">
+        <span class="eyebrow">Certifications</span>
+        <h2 style="margin-top: 18px">Learning, <em>documented.</em></h2>
+      </div>
+      <p class="lede reveal">Professional learning credentials and English-language proficiency assessments completed through independent and university-based programs.</p>
+    </div>
+
+    <div class="certification-grid reveal">
+      <article class="certification-card">
+        <a class="certification-preview" href="images/certificates/agile.jpeg" target="_blank" rel="noopener noreferrer" aria-label="View Agile Explorer certificate">
+          <img src="images/certificates/agile.jpeg" alt="IBM Agile Explorer certificate">
+        </a>
+        <div class="certification-info">
+          <span class="log-date">IBM · SEPTEMBER 2024</span>
+          <h3>Agile Explorer</h3>
+          <p>An introduction to agile principles and practices.</p>
+          <a class="certification-link" href="images/certificates/agile.jpeg" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="certification-card">
+        <a class="certification-preview" href="images/certificates/eprt.png" target="_blank" rel="noopener noreferrer" aria-label="View EPrT certificate">
+          <img src="images/certificates/eprt.png" alt="Telkom University EPrT certificate">
+        </a>
+        <div class="certification-info">
+          <span class="log-date">TELKOM UNIVERSITY · 15 OCTOBER 2024</span>
+          <h3>EPrT®</h3>
+          <p>English Proficiency Test administered by the Language Center, Telkom University.</p>
+          <span class="certification-status expired">Validity ended · 21 October 2026</span>
+          <a class="certification-link" href="images/certificates/eprt.png" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="certification-card">
+        <a class="certification-preview" href="images/certificates/ecct.png" target="_blank" rel="noopener noreferrer" aria-label="View ECCT certificate">
+          <img src="images/certificates/ecct.png" alt="Telkom University ECCT certificate">
+        </a>
+        <div class="certification-info">
+          <span class="log-date">TELKOM UNIVERSITY · 16 SEPTEMBER 2026</span>
+          <h3>ECCT®</h3>
+          <p>English-language competency assessment administered by the Language Center, Telkom University.</p>
+          <span class="certification-status current">Valid until · 16 September 2028</span>
+          <a class="certification-link" href="images/certificates/ecct.png" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+      
+    </div>
+  </main>
+
+    <footer class="site-foot" id="contact">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a class="brand" href="#home" aria-label="Dhivuca Bimasakti, back to home">
+            <span class="brand-mark"><span></span></span>
+            Dhivuca Bimasakti
+          </a>
+          <p>Undergraduate student at Telkom University, exploring technology, research, and practical problem-solving.</p>
+        </div>
+
+        <div class="foot-col">
+          <h3>Explore</h3>
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+          <a href="#tools">Tools &amp; Technologies</a>
+          <a href="#certifications">Certifications</a>
+        </div>
+
+        <div class="foot-col">
+          <h3>Contact</h3>
+          <a href="mailto:akunsekoladhivu@gmail.com">akunsekoladhivu@gmail.com</a>
+          <a href="https://www.linkedin.com/in/dhivuca-b-75101b386/" target="_blank" rel="noopener noreferrer">LinkedIn · Dhivuca B.</a>
+          <a href="https://github.com/Vuca-B" target="_blank" rel="noopener noreferrer">GitHub · Vuca-B</a>
+        </div>
+      </div>
+
+      <div class="foot-bottom">
+        <span>© 2026 Dhivuca Bimasakti</span>
+        <span>Learning, building, and moving forward.</span>
+      </div>
+    </div>
+  </footer>
+
+  
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="src/aurora.js"></script>
+  <script type="module" src="src/site.js"></script>
+</body>
+</html>
